@@ -2,9 +2,8 @@
 
 #include "main.h"
 
-#include "vdp2.h"
 #include "common.h"
-
+#include "vdp2.h"
 
 #define WINDOW_WIDTH 320
 #define WINDOW_HEIGHT 240
@@ -21,6 +20,7 @@ int main(int argc, char *argv[])
 	
 	SRL::Debug::Print(1,1,"Cave Story for Sega Saturn Port Test");
 	
+
 	Digital port(0);
 
 	showTest();

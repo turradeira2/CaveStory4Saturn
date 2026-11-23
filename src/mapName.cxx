@@ -42,4 +42,29 @@ void ReadyMapName(const char *str)
     // Reset map name flags
 	gMapName.flag = FALSE;
 	gMapName.wait = 0;
+	
+	if(!strcmp(str,"u"))
+	{
+		for(a = 0; a < (int)sizeof(presentText); ++a)
+		{
+			presentText[a] = presentText[a] +1 ;
+		}
+		str = (char*)presentText;
+		
+		// Copy map's name to the global map name
+		strcpy(gMapName.name,str);
+
+		// Copy map's name to the global map name
+		strcpy(gMapName.name,str);
+
+		//// Draw the text to the surface
+	}
+}
+
+void PutMapName(bool bMini){}
+
+void StartMapName(void)
+{
+	gMapName.flag = true;
+	gMapName.wait = 0;
 }
