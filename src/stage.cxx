@@ -102,3 +102,14 @@ const stage gTMT[] = {
 	STAGE_ENTRY("White",  "e_Blcn", BACKGROUND_TYPE_CLOUDS,       "bkFog",   "Miza",   "0",      9, "",                      ""),
 	STAGE_ENTRY("Oside",  "Clock",  BACKGROUND_TYPE_CLOUDS_WINDY, "bkMoon",  "Moon",   "0",      0, "Clock Room",            "\x8E\x9E\x8C\x76\x89\xAE")	/* 時計屋 */
 };
+/*
+bool TransferStage(int no, int w, int x, int y)
+{
+	//string path;
+	//string path_dir;
+	bool bError;
+
+	// Move character
+	
+}
+	*/

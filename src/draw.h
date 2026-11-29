@@ -2,6 +2,9 @@
 
 #include <srl.hpp>
 
+extern RECT grcGame;
+extern RECT grcFull;
+
 typedef enum SurfaceID
 {
 	SURFACE_ID_TITLE = 0,

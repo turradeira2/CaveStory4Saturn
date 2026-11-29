@@ -60,3 +60,7 @@ typedef struct MYCHAR
 } MYCHAR;
 
 extern MYCHAR gMC;
+
+void InitMyChar(void);
+void AnimationMyChar(bool bKey);
+void ShowMyChar(bool bShow);

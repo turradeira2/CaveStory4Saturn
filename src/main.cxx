@@ -4,6 +4,7 @@
 
 #include "common.h"
 #include "vdp2.h"
+#include "input.h"
 
 #define WINDOW_WIDTH 320
 #define WINDOW_HEIGHT 240
@@ -20,18 +21,24 @@ int main(int argc, char *argv[])
 	
 	SRL::Debug::Print(1,1,"Cave Story for Sega Saturn Port Test");
 	
-
-	Digital port(0);
+	//Digital port(0);
 
 	showTest();
 	
 	while (1)
 	{
+		initInput();
+		if (gKeyDown)
+		{
+			SRL::Debug::Print(2,1,"DOWN");
+		}
+		
+		/*
 		if(port.IsConnected())
 		{
 			if(port.IsHeld(Digital::Button::Up))
 			{
-				/* code */
+				
 			}
 			if(port.IsHeld(Digital::Button::Down))
         	{
@@ -46,6 +53,8 @@ int main(int argc, char *argv[])
         	    
         	}
 		}
+
+		*/
 		if(SRL::Cd::IsTrayOpen())
 		{
 			SYS_Exit(0);
