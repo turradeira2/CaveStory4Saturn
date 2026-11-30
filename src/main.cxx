@@ -4,7 +4,7 @@
 
 #include "common.h"
 #include "vdp2.h"
-#include "input.h"
+#include "keyControl.h"
 
 #define WINDOW_WIDTH 320
 #define WINDOW_HEIGHT 240
@@ -27,34 +27,9 @@ int main(int argc, char *argv[])
 	
 	while (1)
 	{
-		initInput();
-		if (gKeyDown)
-		{
-			SRL::Debug::Print(2,1,"DOWN");
-		}
+		UpdateKeyControl();
+		GetTrg();
 		
-		/*
-		if(port.IsConnected())
-		{
-			if(port.IsHeld(Digital::Button::Up))
-			{
-				
-			}
-			if(port.IsHeld(Digital::Button::Down))
-        	{
-            	
-        	}
-        	if(port.IsHeld(Digital::Button::Left))
-        	{
-        	    
-        	}
-        	if(port.IsHeld(Digital::Button::Right))
-        	{
-        	    
-        	}
-		}
-
-		*/
 		if(SRL::Cd::IsTrayOpen())
 		{
 			SYS_Exit(0);

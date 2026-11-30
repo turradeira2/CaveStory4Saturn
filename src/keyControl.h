@@ -1,6 +1,11 @@
+// THIS IS DECOMPILED PROPRIETARY CODE - USE AT YOUR OWN RISK.
+//
+// The original code belongs to Daisuke "Pixel" Amaya.
+//
+// Modifications and custom code are under the MIT licence.
+// See LICENCE.txt for details.
+
 #pragma once
-
-
 
 enum KeyBind
 {
@@ -49,10 +54,10 @@ extern long gKeyMap;
 extern long gKeyOk;
 extern long gKeyCancel;
 
-extern bool gKeyLeft;
-extern bool gKeyUp;
-extern bool gKeyRight;
-extern bool gKeyDown;
+extern long gKeyLeft;
+extern long gKeyUp;
+extern long gKeyRight;
+extern long gKeyDown;
 
-bool initInput();
+void UpdateKeyControl(void);
 void GetTrg(void);
