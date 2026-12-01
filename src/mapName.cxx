@@ -61,7 +61,6 @@ void ReadyMapName(const char *str)
 	}
 }
 
-void PutMapName(bool bMini){}
 
 void StartMapName(void)
 {
