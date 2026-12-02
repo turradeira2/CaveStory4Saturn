@@ -8,3 +8,8 @@ Assets from original game.
 Based on CSE2
 
 Specific parts re-written for SRL by me (with some assistance from AI)
+
+Credits:
+SaturnRingLib by ReyeMe
+Ponesound-SRL by bimmerlabs
+Ponesound by Ponut64
