@@ -6,6 +6,10 @@
 #include "main.h"
 #include "common.h"
 
+/*
+    DON'T FORGET TO INSTALL PONESOUND!
+*/
+
 using namespace SRL::Types;
 using namespace SRL::Ponesound;
 const int16_t maxSamples = 9;
